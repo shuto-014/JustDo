@@ -17,7 +17,7 @@ struct TodoListView: View {
             VStack {
                 // 入力エリア
                 HStack {
-                    TextField("やることを書く", text: $newTodoTitle)
+                    TextField("やることを書く!", text: $newTodoTitle)
                         .onSubmit {
                             viewModel.addTodo(title: newTodoTitle)
                             newTodoTitle = ""
